@@ -46,4 +46,4 @@ I use synthetic or otherwise appropriate learning data in personal experiments, 
 
 I believe the most valuable analytical work connects **business context, architecture, cross-disciplinary learning, and sound judgment** to outcomes that matter.
 
-[Connect with me on LinkedIn](https://<scrubbed-url-domain>/in/christopherstoops?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+[Connect with me on LinkedIn](https://<scrubbed-url-domain>/in/christopherstoops/)
